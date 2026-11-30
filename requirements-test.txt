@@ -2,7 +2,7 @@
 # Optional audio/media dependencies are intentionally omitted: the bot
 # already treats them as optional imports, and tests do not connect to voice.
 fastapi>=0.165.0,<1.0.0
-httpx>=0.28.1,<1.0.0
+httpx>=0.29.0,<1.0.0
 pytest>=9.2.0,<10.0.0
 pytest-asyncio>=1.5.0,<2.0.0
 
